@@ -267,7 +267,7 @@
     .hero-avatar-ring {
       position: absolute; inset: 0; border-radius: 50%;
       background: conic-gradient(from 0deg, var(--accent), var(--accent2), var(--accent3), var(--accent));
-      animation: spinRing 6s linear infinite;
+      animation: spinRing 20s linear infinite;
       padding: 3px;
     }
     .hero-avatar-inner {
@@ -360,7 +360,12 @@
     }
     .skill-card:hover { transform: translateY(-6px) scale(1.03); border-color: var(--accent); box-shadow: 0 12px 40px var(--glow); }
     .skill-card:hover::before { opacity: 0.06; }
-    .skill-icon { font-size: 2rem; margin-bottom: 10px; position: relative; z-index: 1; }
+.skill-icon img {
+  width: 45px;
+  height: 45px;
+  object-fit: contain;
+  display: block;
+}
     .skill-name { font-size: 0.82rem; font-weight: 600; color: var(--text); position: relative; z-index: 1; }
     .skill-bar-wrap { margin-top: 10px; position: relative; z-index: 1; }
     .skill-bar-track {
@@ -852,13 +857,12 @@
           <div class="hero-avatar-wrap">
             <div class="hero-avatar-ring">
               <div class="hero-avatar-inner">
-                <!-- Replace with <img src="your-photo.jpg" alt="Your Name" /> -->
-                <span class="hero-avatar-emoji">👨‍💻</span>
+                <img src="C:\Users\DELL\OneDrive\Pictures\me.png" alt="Shankar" />
               </div>
             </div>
-            <div class="chip chip-1"><span>🐍</span> Python</div>
-            <div class="chip chip-2"><span>🤖</span> Machine Learning</div>
-            <div class="chip chip-3"><span>📊</span> Data Analysis</div>
+            <div class="chip chip-1"><span>👨🏻‍💻</span> Frontend Developer</div>
+            <div class="chip chip-2"><span>🤖</span> AI & ML</div>
+            <div class="chip chip-3"><span>📊</span> Data Analytics</div>
           </div>
         </div>
       </div>
@@ -871,8 +875,8 @@
       <div class="about-grid">
         <div class="about-img-wrap" data-aos="fade-right" data-aos-duration="800">
           <div class="about-img-box">
-            <!-- Replace with <img src="about-photo.jpg" alt="About Me" /> -->
-            <span>🧠</span>
+            <img src="C:\Users\DELL\OneDrive\Pictures\me2.jpeg" alt="Shankar 1" />
+            <span></span>
           </div>
           <div class="about-deco"></div>
         </div>
@@ -1062,7 +1066,7 @@
             </div>
             <div class="project-links">
               <a href="#" class="proj-link"><i class="fab fa-github"></i> Code</a>
-              <a href="https://sankarbhavani853-del.github.io/kts-milk-frontend/" class="proj-link secondary"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+              <a href="#" class="proj-link secondary"><i class="fas fa-external-link-alt"></i> Live Demo</a>
             </div>
           </div>
         </div>
@@ -1275,24 +1279,23 @@
 
   // ---------- SKILLS DATA ----------
   const skills = [
-   { name: 'Python',       icon: '🐍', pct: 80 },
-  { name: 'SQL',          icon: '🗄️', pct: 85 },
-  { name: 'Power BI',     icon: '📊', pct: 85 },
-  { name: 'Tableau',      icon: '📈', pct: 75 },
-  { name: 'Excel',        icon: '📋', pct: 88 },
-  { name: 'Pandas',       icon: '🐼', pct: 75 },
-  { name: 'NumPy',        icon: '🔢', pct: 72 },
-  { name: 'Scikit-Learn', icon: '🤖', pct: 68 },
-  { name: 'Machine Learning', icon: '🧠', pct: 70 },
-  { name: 'HTML',         icon: '🌐', pct: 78 },
-  { name: 'CSS',          icon: '🎨', pct: 75 },
-  { name: 'JavaScript',   icon: '⚡', pct: 65 },
-  { name: 'Git & GitHub', icon: '🌿', pct: 70 },
-  { name: 'Data Analysis',icon: '📊', pct: 82 },
-  { name: 'Data Visualization', icon: '📉', pct: 80 },
-  { name: 'Statistics',   icon: '📐', pct: 72 },
+  { name: 'Python', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg', pct: 80 },
+  { name: 'SQL', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg', pct: 85 },
+  { name: 'Power BI', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/powerbi/powerbi-original.svg', pct: 85 },
+  { name: 'Tableau', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tableau/tableau-original.svg', pct: 75 },
+  { name: 'Excel', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg', pct: 88 },
+  { name: 'Pandas', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg', pct: 75 },
+  { name: 'NumPy', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg', pct: 72 },
+  { name: 'Scikit-Learn', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg', pct: 68 },
+  { name: 'Machine Learning', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg', pct: 70 },
+  { name: 'HTML', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg', pct: 78 },
+  { name: 'CSS', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg', pct: 75 },
+  { name: 'JavaScript', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg', pct: 65 },
+  { name: 'Git & GitHub', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg', pct: 70 },
+  { name: 'Data Analysis', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg', pct: 82 },
+  { name: 'Data Visualization', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/d3js/d3js-original.svg', pct: 80 },
+  { name: 'Statistics', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg', pct: 72 },
 ];
-
   const grid = document.getElementById('skills-grid');
   skills.forEach((s, i) => {
     const el = document.createElement('div');
@@ -1300,14 +1303,18 @@
     el.setAttribute('data-aos', 'zoom-in');
     el.setAttribute('data-aos-delay', String(i * 40));
     el.innerHTML = `
-      <div class="skill-icon">${s.icon}</div>
-      <div class="skill-name">${s.name}</div>
-      <div class="skill-bar-wrap">
-        <div class="skill-bar-track">
-          <div class="skill-bar-fill" data-pct="${s.pct}"></div>
-        </div>
-        <div class="skill-pct">${s.pct}%</div>
-      </div>`;
+  <div class="skill-icon">
+    <img src="${s.img}" alt="${s.name} icon"
+         loading="lazy"
+         onerror="this.style.display='none'">
+  </div>
+  <div class="skill-name">${s.name}</div>
+  <div class="skill-bar-wrap">
+    <div class="skill-bar-track">
+      <div class="skill-bar-fill" data-pct="${s.pct}"></div>
+    </div>
+    <div class="skill-pct">${s.pct}%</div>
+  </div>`;
     grid.appendChild(el);
   });
 
@@ -1805,4 +1812,3 @@
   </style>
 </body>
 </html>
-
